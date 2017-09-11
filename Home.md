@@ -30,5 +30,3 @@ Notes
 2 Please keep the example line at the bottom of the list, update its number.
 
 3 Add two brackets if the page name is the same as the entry, such as: [[Name of Page]]. Or, enclose the text in single brackets and the address in parentheses, such as: [A Random Github Page](https://github.com/jmh010).
-
-If you're having trouble coming up with ideas check out the Brainstorm page.

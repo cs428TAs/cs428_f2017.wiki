@@ -18,7 +18,7 @@ I recommend implementing Liero3D in the free game engine Unity3D, but I am open 
 
 Required features of this product would include:
 <ul>
-<li>A run time constructible and destructible voxel terrain. For those of you unfamiliar with the concept of Voxels, it is similar to minecraft, but not composed of cubes. Google will be your friend here, but search for smooth voxel terrain, not minecraft esque voxels.</li>
+<li>A run time constructible and destructible voxel terrain. For those of you unfamiliar with the concept of Voxels, it is similar to minecraft, but not composed of cubes. Google will be your friend here, but search for smooth voxel terrain, not minecraft-esque voxels.</li>
 <li>Online multiplayer action. While a lobby or matchmaking system is not required, the increased inputs required for three dimensional control make the original two players on one keyboard impossible, and thus online action is required.
 </li>
 <li>Custom physics interactions. The amount of physics needed to be implemented is small, but in order to properly recreate the zangy action of Liero in three dimensions some custom, carntoonish physics will need to be created.</li>

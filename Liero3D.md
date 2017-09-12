@@ -9,7 +9,7 @@ A screen shot of original Liero taken from http://www.dosgamesarchive.com/downlo
 
 Liero3D will seek to bring this frantic action into the three dimensional world, and expand upon it as well as in order make it more fun than ever and ensure that there is truly never a dull moment.
 
-A screen shot of what and early build of Liero3D MIGHT look like
+A screen shot of what an early build of Liero3D MIGHT look like
 ![](https://image.ibb.co/nR1JRv/Liero3_DPic.png)
 
 ### **Details**
@@ -22,7 +22,7 @@ Required features of this product would include:
 <li>Online multiplayer action. While a lobby or matchmaking system is not required, the increased inputs required for three dimensional control make the original two players on one keyboard impossible, and thus online action is required.
 </li>
 <li>Custom physics interactions. The amount of physics needed to be implemented is small, but in order to properly recreate the zangy action of Liero in three dimensions some custom, carntoonish physics will need to be created.</li>
-<li>Basic artistic assets. The art for this game isn't demanding, but it would certaintly be helpful if someone knew how to, or was willing to learn, how to create assets.</li>
+<li>Basic artistic assets. The art for this game isn't demanding, but it would certainly be helpful if someone knew, or was willing to learn, how to create assets.</li>
 <li>An arsenal of weapons and tools. This is a fighting game! The worms must have their guns and grappling hooks in order to do battle!</li>
 </ul>
 

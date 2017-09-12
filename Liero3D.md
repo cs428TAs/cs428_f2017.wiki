@@ -7,7 +7,7 @@ Liero, and the subsequent OpenLieroX in open source code, was a 2D "extremely ad
 A screen shot of original Liero taken from http://www.dosgamesarchive.com/download/liero/
 ![](http://image.dosgamesarchive.com/screenshots/small/liero1.gif)
 
-Liero3D will seek to bring this frantic action into the three dimensional world, and expand upon it as well as in order make it more fun than ever and ensure that there is truly never a dull moment.
+Liero3D will seek to bring this frantic action into the three dimensional world, and expand upon it as well in order to make it more fun than ever and ensure that there is truly never a dull moment.
 
 A screen shot of what an early build of Liero3D MIGHT look like
 ![](https://image.ibb.co/nR1JRv/Liero3_DPic.png)

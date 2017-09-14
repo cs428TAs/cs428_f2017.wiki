@@ -27,7 +27,7 @@ I have done user testing with members of the church and there is a high demand f
 ## Lets build this together and make it real! :)
 
 This would be OUR project as a team, and I'm completely open to any input or feedback! 
-We can do Android, iOS, Web, use Google Firebase for a real time database, add features, remove features, etc...
+We can do Android, or iOS, or Web, use Google Firebase for a real time database, add features, remove features, etc...
 
 ### VOTE FOR THIS PROJECT! 😃 
 

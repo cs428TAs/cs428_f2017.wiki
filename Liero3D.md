@@ -32,3 +32,6 @@ If we stretch, we might even take a stab at such things as AI opponents, Radar, 
 I have worked on this project before on my own, but never completed it. While I intend to start from scratch to get the full project experience, I do intend to bring experience with me regarding potential pitfalls, as well as fully functional Voxel Code.
 
 Lets make the craziest, most fun underground worm fighting game ever!
+
+### **Interested Individuals**
+Matthew Tays

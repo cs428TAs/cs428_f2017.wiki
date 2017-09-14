@@ -34,4 +34,6 @@ I have worked on this project before on my own, but never completed it. While I 
 Lets make the craziest, most fun underground worm fighting game ever!
 
 ### **Interested Individuals**
-Matthew Tays
+<ul>
+<li>Matthew Tays</li>
+<ul>

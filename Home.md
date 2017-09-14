@@ -23,7 +23,7 @@ After the deadline for proposals are in, students will put their names on lists 
 ----|---------------------------------------------------|----------------------------
 1   | [[Joseph's Proposal Example]]                     | 1
 2   | [[Liero3D]]                                       | 1
-3   | [[Interactive Sunday School App]]                 | 1
+3   | [[SunPlay: Interactive Sunday School App]]        | 1
 
 
 Notes

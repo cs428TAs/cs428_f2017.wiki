@@ -33,7 +33,7 @@ After the deadline for proposals are in, students will put their names on lists 
 10  | [[Provo Housing App]] | 1
 11  | [[The Wizarding World]] | 1
 12  | [[The Favor System]] | 1
-13  | [[Groceries Delivery App]] | 1
+13  | [[Groceries Pickup App]] | 1
 
 Notes
 

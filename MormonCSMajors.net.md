@@ -32,5 +32,5 @@ I hope you will see the fun in this project, and help me make this dating websit
 
 # **Interested People**
 
-Adam Charlton 
+Adam Charlton, 
 Rachel Bangochea

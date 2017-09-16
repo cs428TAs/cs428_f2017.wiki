@@ -23,6 +23,8 @@
 ## Explanation
 What if there was an interactive, fun, but reverant way for EVERYONE in a class to share their testimony and answers to discussion prompts, and then have an engaging open class discussion? This would be similar to an iClicker, Kahoot, or JackBox.TV games except built for Sunday School, Seminary, and Institute!
 
+Note: This does not replace teaching lessons, but serves as a tool to enhance lessons along with the scriptures, church videos, etc...
+
 ## Try Out This Clickable Prototype Demo!
 https://marvelapp.com/2b8586b/screen/25331882
 

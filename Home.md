@@ -28,6 +28,7 @@ After the deadline for proposals are in, students will put their names on lists 
 5   | [[Homework Reminder and Scheduler]]               | 1
 6   | [[Audience Engagement App]]               | 1
 7   | [[MormonCSMajors.net]]                            | 2
+8   | [[Dinnr]] | 2
 
 Notes
 

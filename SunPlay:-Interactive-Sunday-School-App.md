@@ -15,7 +15,7 @@
 
 ![](https://dl.dropboxusercontent.com/s/k2wr4sp2v4rkxme/Screen%20Shot%202017-09-16%20at%2012.59.36%20PM.png?dl=0)
 
-## The Solution
+## My Proposed Solution
 ![](https://dl.dropboxusercontent.com/s/e2yotven2l78q93/Screen%20Shot%202017-09-13%20at%205.55.57%20PM-min.png?dl=0)
 
 ![](https://dl.dropboxusercontent.com/s/hhu8xyu3x5yljm4/Screen%20Shot%202017-09-16%20at%201.04.16%20PM.png?dl=0)

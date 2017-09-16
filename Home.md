@@ -27,7 +27,7 @@ After the deadline for proposals are in, students will put their names on lists 
 4   | [First Person Tower Defense (Maybe VR?)](https://github.com/cs428TAs/cs428_f2017/wiki/First-Person-Tower-Defense-Game)     | 1
 5   | [[Homework Reminder and Scheduler]]               | 1
 6   | [[Audience Engagement App]]               | 1
-7   | [[MormonCSMajors.net]]                            | 1
+7   | [[MormonCSMajors.net]]                            | 2
 
 Notes
 

@@ -20,9 +20,12 @@ But don't delay, crack the love code at MormonCSMajors.net today!
 (Ok, sales pitch is over)
 
 The project is to create a dating website themed around CS majors.  Each user will be able to create a bio, upload a picture, and submit a coding question.  In order to make "matches" with other users, a user will have to solve their coding question.
-There is a lot of fun to be had on the back end of also coming up with algorithms to help match similarly minded individuals, like keyword-searches through their bios, love languages, horoscopes, Chinese spirit animals, and the like.
 
-I Hope you will see the fun in this project, and help me make this dating website!
+There will be many different sections to this project, such as a login screen, a database for storing usernames and passwords, a user's page creation setup, viewing other user's pages, solving coding challenges, and just making it fun to use.
+
+There is also a lot of fun to be had on the back end of it coming up with algorithms to help match similarly minded individuals, like keyword-searches through their bios, love languages, horoscopes, Chinese spirit animals, and the like.
+
+I hope you will see the fun in this project, and help me make this dating website!
 
 (There is no conflict of interest, I am already married.)
 

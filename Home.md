@@ -26,7 +26,7 @@ After the deadline for proposals are in, students will put their names on lists 
 3   | [[SunPlay: Interactive Sunday School App]]        | 1
 4   | [First Person Tower Defense (Maybe VR?)](https://github.com/cs428TAs/cs428_f2017/wiki/First-Person-Tower-Defense-Game)     | 1
 5   | [[Homework Reminder and Scheduler]]               | 1
-
+6   | [[Audience Engagement App]]               | 1
 
 Notes
 

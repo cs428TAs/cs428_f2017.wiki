@@ -1,5 +1,5 @@
 # Proposal
-A mentalist is defined as "a magician who performs feats that apparently demonstrate extraordinary mental powers, such as mind-reading".  tournamentalist.com is a multi-platform tournament management system that is "so easy to use it's like it is reading your mind"&trade;
+A mentalist is defined as "a magician who performs feats that apparently demonstrate extraordinary mental powers, such as mind-reading".  tournamentalist.com is a multi-platform tournament management system that is "so easy to use it's like it is reading your mind"&trade;.
 
 The goal is to provide a robust, scalable tool for creating and managing tournaments of any kind, from the family turkey bowl to massive international tournaments involving millions (if not billions) of people.  
 

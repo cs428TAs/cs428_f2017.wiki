@@ -16,3 +16,6 @@ Features:
 First, model the data (figure out entities, object attributes, relationships, etc). Second, create an api for managing user actions (any web framework would do). Third, front-end. To speed it up, we could use some multi-platform framework (ionic or react native).
 
 I don't have all the answers, but I think it's reasonable.
+
+## Interested People
+* Neil Spackman

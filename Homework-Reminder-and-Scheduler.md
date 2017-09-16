@@ -13,6 +13,7 @@ assignment description, due date, estimated time to complete, class, etc.
 * Suggest times to work on assignments. 
     * Example: A reading is due tomorrow and is estimated to take an hour. The app will analyze your schedule and suggest a time to do the reading. 
 
+## Interested Individuals
 
-
+1. Kathryn Rasmussen
 

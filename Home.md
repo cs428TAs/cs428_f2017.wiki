@@ -29,7 +29,7 @@ After the deadline for proposals are in, students will put their names on lists 
 6   | [[Audience Engagement App]]               | 1
 7   | [[MormonCSMajors.net]]                            | 2
 8   | [[Dinnr]] | 1
-9   | [[tournamentalist]] | 1
+9   | [[Tournamentalist]] | 1
 10  | [[Provo Housing App]] | 1
 Notes
 

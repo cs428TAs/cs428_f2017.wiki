@@ -1,10 +1,10 @@
 # Homework Reminder App/Webpage 
 
 
-## Problem: 
+## Problem
 Staying on top of your homework is a pain and can quickly become frustrating and a hassle. It is easy to forget assignments in the middle of the semester. To top it off, most students also participate in extracurricular activities. This adds to the difficulty of staying on top of school work and balancing life. To help with this we need an app/website that will remind you of homework assignments and will help to plan time to work on them. This app/website will help students organize their lives better and stay on top of school work. 
 
-## Basic Functionality: 
+## Basic Functionality
 * Easy way to input homework assignments with helpful information 
 assignment description, due date, estimated time to complete, class, etc. 
 * Send reminders to start and complete the assignment.

@@ -33,6 +33,8 @@ After the deadline for proposals are in, students will put their names on lists 
 10  | [[Provo Housing App]] | 1
 11  | [[The Wizarding World]] | 1
 12  | [[The Favor System]] | 1
+13  | [[Groceries Delivery App]] | 1
+
 Notes
 
 1 You may wish to copy the proposal example. You will need a list of interested individuals at the bottom of the page.

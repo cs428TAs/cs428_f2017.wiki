@@ -10,7 +10,7 @@
 ## The Problem
 ![](https://dl.dropboxusercontent.com/s/31j2afx5ua26eup/Screen%20Shot%202017-09-13%20at%205.56.16%20PM-min.png?dl=0)
 
-## Other Solutions
+## Competitors
 ![](https://dl.dropboxusercontent.com/s/lukomxtehajx6ek/Screen%20Shot%202017-09-16%20at%2012.59.29%20PM.png?dl=0)
 
 ![](https://dl.dropboxusercontent.com/s/k2wr4sp2v4rkxme/Screen%20Shot%202017-09-16%20at%2012.59.36%20PM.png?dl=0)

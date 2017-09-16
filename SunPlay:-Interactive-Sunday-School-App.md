@@ -10,8 +10,15 @@
 ## The Problem
 ![](https://dl.dropboxusercontent.com/s/31j2afx5ua26eup/Screen%20Shot%202017-09-13%20at%205.56.16%20PM-min.png?dl=0)
 
+## Other Solutions
+![](https://dl.dropboxusercontent.com/s/lukomxtehajx6ek/Screen%20Shot%202017-09-16%20at%2012.59.29%20PM.png?dl=0)
+
+![](https://dl.dropboxusercontent.com/s/k2wr4sp2v4rkxme/Screen%20Shot%202017-09-16%20at%2012.59.36%20PM.png?dl=0)
+
 ## The Solution
 ![](https://dl.dropboxusercontent.com/s/e2yotven2l78q93/Screen%20Shot%202017-09-13%20at%205.55.57%20PM-min.png?dl=0)
+
+![](https://dl.dropboxusercontent.com/s/hhu8xyu3x5yljm4/Screen%20Shot%202017-09-16%20at%201.04.16%20PM.png?dl=0)
 
 ## Explanation
 What if there was an interactive, fun, but reverant way for EVERYONE in a class to share their testimony and answers to discussion prompts, and then have an engaging open class discussion? This would be similar to an iClicker, Kahoot, or JackBox.TV games except built for Sunday School, Seminary, and Institute!

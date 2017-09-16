@@ -41,3 +41,6 @@ We can do Android, or iOS, or Web, use Google Firebase for a real time database,
 ### VOTE FOR THIS PROJECT! 😃 
 
 ![](https://dl.dropboxusercontent.com/s/0tsr0jclr3zrk7j/Screen%20Shot%202017-09-13%20at%206.38.41%20PM-min.png?dl=0)
+
+## Interested Individuals:
+* Mitch Clements

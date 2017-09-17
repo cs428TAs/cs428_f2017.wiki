@@ -35,6 +35,7 @@ After the deadline for proposals are in, students will put their names on lists 
 12  | [[The Favor System]] | 1
 13  | [[Groceries Pickup App]] | 1
 14  | [[FactChecker]] | 1
+15 | [[Heightened Reality Adventure Exploration Game]] | 0
 
 Notes
 

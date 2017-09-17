@@ -1,0 +1,22 @@
+# Problem
+
+In light of the recent Equifax hack, we need to recognize that Social Security numbers were never meant to be a means of identification. If someone has your last 4 digits, they can figure out your first 3 by finding out when your were born, which leaves a comfortable 100 options to guess. easy.
+
+Also, how annoying is it, when you move, to notify every place of your new address? Same goes for phone numbers, official name, etc. The answer is VERY ANNOYING.
+
+# Solution
+
+It's time to modernize the way we identify - it's called Moi (that's "me", in French). By scanning a legitimate form of id, running facial recognition through the phone's front camera will allow us to verify that the correct person is implementing the account. Then, by implementing a PIN/touch id, we can limit access to the account to only the legitimate user. By using blockchain technology, we can verify that all info is pristine, and not tampered.
+
+Once the user is logged in, they can generate public keys to give to anyone needing to verify identify (i.e. background check, job application, etc.).  They will also have a token to give in place of their address (for anyone needing to contact them via mail, for example an account at a doctor's office). By setting up an API on our end, we can do things like verify the person's identity, return the person's mailing address, or other specified info. 
+
+# Join if:
+
+- You want to use machine learning to recognize faces, collect data, and monitor accounts for fraudulent behavior/security threats.
+- You want to learn blockchain technology (It's the tech that makes bitcoin work)
+- You want to make a difference in the world
+- You want to make $$$$
+
+# Interested People
+* Cole Fox
+* Ty Udy

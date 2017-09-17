@@ -40,6 +40,7 @@ After the deadline for proposals are in, students will put their names on lists 
 17 | [[Testing Center Line Prediction Tool]] | 0
 18 | [[Original 2D Scroller]] | 1
 19 | [[Assassins or Zombie Mobile App]] | 0
+20 | [[Inverted Recipe App]] | 0
 
 Notes
 

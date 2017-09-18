@@ -7,6 +7,6 @@ Not sure about a lot of the details. Develop either a web based or application b
 # Interested Individuals 
 - Jacob Whitaker
 - Sean George
-
+- Trevor Renshaw
 
 ![Mario](https://pressstart2begin.files.wordpress.com/2013/08/nes_super_mario_bros-1.png?w=593)

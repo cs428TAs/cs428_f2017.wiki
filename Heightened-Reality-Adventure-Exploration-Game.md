@@ -3,7 +3,9 @@ This type of game would provide an intriguing motivation for people to get out a
 
 ## Scenario
 **Clue 1** - App comes preloaded with an audio recording of an "intercepted phone call" talking about a rendezvous somewhere close to Southworth Hall on Center Street
+
 **Clue 2** @ Southworth Hall - Phone NFC interacts with a hidden passive RFID in that area, triggering the next clue: A scrap of paper is inventoried with four numbers on it, and an augmented reality overlay of a message on the ground points the user across the street.
+
 **Clue 3** @ across the street - Phone interacts with next hidden passive RFID, revealing a virtual locked box. Using the four numbers from the scrap of paper it is opened.
 et cetera.
 

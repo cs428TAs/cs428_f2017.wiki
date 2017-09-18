@@ -20,3 +20,4 @@ We would need to decide what type of database to use. Solr has powerful searchin
 
 ## Interested People
 * Sean George
+* Alise Wiseman

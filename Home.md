@@ -31,7 +31,7 @@ After the deadline for proposals are in, students will put their names on lists 
 8   | [[Dinnr]] | 2
 9   | [[Tournamentalist]] | 1
 10  | [[Provo Housing App]] | 2
-11  | [[The Wizarding World]] | 1
+11  | [[The Wizarding World]] | 2
 12  | [[The Favor System]] | 1
 13  | [[Groceries Pickup App]] | 1
 14  | [[FactChecker]] | 1

@@ -20,3 +20,4 @@ Once the user is logged in, they can generate public keys to give to anyone need
 # Interested People
 * Cole Fox
 * Ty Udy
+* Trevor Lyon

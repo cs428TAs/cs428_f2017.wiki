@@ -7,4 +7,5 @@ Automate all the setup and play of the popular game Assassins (see [this link](h
 * Server and client communication/management
 
 ## Interested Individuals
-* Matthew Tays * Jasmyne Carson
+* Matthew Tays 
+* Jasmyne Carson

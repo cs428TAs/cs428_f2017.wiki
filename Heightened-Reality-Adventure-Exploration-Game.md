@@ -1,6 +1,8 @@
 ## Proposal
 This type of game would provide an intriguing motivation for people to get out and explore the world around them. Users are guided through a "quest" that could lead them anywhere from up a mountain, through a city, to a lake, or into a mine. Imagine geocaching that's more interactive, with checkpoints, that's wrapped in a storyline (and takes you cooler places).
 
+This project has a ton of room for creative exploration and implementation.
+
 ## Scenario
 **Clue 1** - App comes preloaded with an audio recording of an "intercepted phone call" talking about a rendezvous somewhere close to Southworth Hall on Center Street
 
@@ -9,8 +11,6 @@ This type of game would provide an intriguing motivation for people to get out a
 **Clue 3** @ across the street - Phone interacts with next hidden passive RFID, revealing a virtual locked box. Using the four numbers from the scrap of paper it is opened.
 
 et cetera.
-
-Tons of room for creative exploration and implementation.
 
 ## Rough Details
 * Experimentation with Android or Apple NFCs and their communication with passive RFIDs

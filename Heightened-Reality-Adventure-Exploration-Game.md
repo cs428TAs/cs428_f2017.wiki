@@ -20,3 +20,4 @@ et cetera.
 * Possible experimentation of using Augmented Reality-type graphics (probably too optimistic)
 
 ## Interested Individuals
+1. Jasmyne Carson

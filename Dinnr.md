@@ -30,3 +30,4 @@ There are also a lot of other things to consider, like adding an easy way to try
 ## Interested Individuals
 
 1. Trevor Renshaw
+2. Alise Wiseman

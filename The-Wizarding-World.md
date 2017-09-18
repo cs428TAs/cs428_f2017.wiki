@@ -12,3 +12,4 @@ I thought it could be fun to create a game sort of like Pokémon Go that would a
 
 ## Interested Individuals
 Alise Wiseman
+Trevor Renshaw

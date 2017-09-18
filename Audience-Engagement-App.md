@@ -19,3 +19,4 @@ I don't have all the answers, but I think it's reasonable.
 
 ## Interested People
 * Neil Spackman
+* Cole Fox

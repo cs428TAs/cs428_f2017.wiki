@@ -44,3 +44,4 @@ We can do Android, or iOS, or Web, use Google Firebase for a real time database,
 
 ## Interested Individuals:
 * Mitch Clements
+* Alise Wiseman

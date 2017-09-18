@@ -35,11 +35,11 @@ After the deadline for proposals are in, students will put their names on lists 
 12  | [[The Favor System]] | 1
 13  | [[Groceries Pickup App]] | 1
 14  | [[FactChecker]] | 1
-15 | [[Heightened Reality Adventure Exploration Game]] | 0
+15 | [[Heightened Reality Adventure Exploration Game]] | 1
 16 | [[Moi]] | 3
 17 | [[Testing Center Line Prediction Tool]] | 0
 18 | [[Original 2D Scroller]] | 1
-19 | [[Assassins or Zombie Mobile App]] | 1
+19 | [[Assassins or Zombie Mobile App]] | 2
 20 | [[Inverted Recipe App]] | 1
 
 Notes

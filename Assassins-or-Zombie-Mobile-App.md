@@ -9,3 +9,4 @@ Automate all the setup and play of the popular game Assassins (see [this link](h
 ## Interested Individuals
 * Matthew Tays 
 * Jasmyne Carson
+* Sean George

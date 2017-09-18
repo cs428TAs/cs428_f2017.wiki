@@ -23,10 +23,10 @@ After the deadline for proposals are in, students will put their names on lists 
 ----|---------------------------------------------------|----------------------------
 1   | [[Joseph's Proposal Example]]                     | 1
 2   | [[Liero3D]]                                       | 1
-3   | [[Interactive Sunday School Class App]]           | 1
+3   | [[Interactive Sunday School Class App]]           | 2
 4   | [First Person Tower Defense (Maybe VR?)](https://github.com/cs428TAs/cs428_f2017/wiki/First-Person-Tower-Defense-Game)     | 2
 5   | [[Homework Reminder and Scheduler]]               | 1
-6   | [[Audience Engagement App]]               | 1
+6   | [[Audience Engagement App]]               | 2
 7   | [[MormonCSMajors.net]]                            | 2
 8   | [[Dinnr]] | 1
 9   | [[Tournamentalist]] | 1
@@ -35,7 +35,7 @@ After the deadline for proposals are in, students will put their names on lists 
 12  | [[The Favor System]] | 1
 13  | [[Groceries Pickup App]] | 1
 14  | [[FactChecker]] | 1
-15 | [[Heightened Reality Adventure Exploration Game]] | 1
+15 | [[Heightened Reality Adventure Exploration Game]] | 2
 16 | [[Moi]] | 3
 17 | [[Testing Center Line Prediction Tool]] | 0
 18 | [[Original 2D Scroller]] | 2

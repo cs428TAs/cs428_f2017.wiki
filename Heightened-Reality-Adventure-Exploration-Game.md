@@ -21,3 +21,4 @@ et cetera.
 
 ## Interested Individuals
 1. Jasmyne Carson
+2. Alise Wiseman

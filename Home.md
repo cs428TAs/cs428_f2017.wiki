@@ -38,7 +38,7 @@ After the deadline for proposals are in, students will put their names on lists 
 15 | [[Heightened Reality Adventure Exploration Game]] | 1
 16 | [[Moi]] | 3
 17 | [[Testing Center Line Prediction Tool]] | 0
-18 | [[Original 2D Scroller]] | 1
+18 | [[Original 2D Scroller]] | 2
 19 | [[Assassins or Zombie Mobile App]] | 3
 20 | [[Inverted Recipe App]] | 1
 

@@ -16,4 +16,5 @@ assignment description, due date, estimated time to complete, class, etc.
 ## Interested Individuals
 
 1. Kathryn Rasmussen
+2. Alise Wiseman
 

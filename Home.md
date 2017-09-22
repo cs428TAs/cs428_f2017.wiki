@@ -36,7 +36,7 @@ After the deadline for proposals are in, students will put their names on lists 
 13  | [[Groceries Pickup App]] | 1
 14  | [[FactChecker]] | 1
 15 | [[Heightened Reality Adventure Exploration Game]] | 3
-16 | [[Moi]] | 3
+16 | [moi](https://github.com/tylerku/moi) | 3
 17 | [[Testing Center Line Prediction Tool]] | 0
 18 | [[Original 2D Scroller]] | 4
 19 | [[Assassins or Zombie Mobile App]] | 3

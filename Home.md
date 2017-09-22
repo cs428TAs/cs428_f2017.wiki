@@ -4,6 +4,9 @@
 
 This wiki hosts our Kickstarter. After the projects have either been "funded" or "dropped," this site will hold the links to each project's Github page.
 
+## Final Projects
+1.  [Audience Engagement App](https://github.com/AudienceEngagementApp/AudienceEngagement/wiki)
+
 ## Proposed Projects
 
 ### Instructions

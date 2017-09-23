@@ -6,6 +6,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 
 ## Final Projects
 1.  [Audience Engagement App](https://github.com/AudienceEngagementApp/AudienceEngagement/wiki)
+2. [Moi](https://github.com/tylerku/moi/wiki)
 
 ## Proposed Projects
 
